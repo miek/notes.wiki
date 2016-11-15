@@ -6,3 +6,7 @@
 
     xinput list
     xinput disable <id>
+
+## MPD host
+
+`export MPD_HOST=zero` in `~/.profile`
