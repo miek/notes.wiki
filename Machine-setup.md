@@ -1,6 +1,6 @@
 ## Things to install
 
-    dmenu i3-wm i3status mosh mpc ncmpcpp vim
+    dmenu i3-wm i3status mosh mpc ncmpcpp vim whois
 
 ## Disable laptop touchpad
 
