@@ -9,4 +9,4 @@
 
 ## MPD host
 
-`export MPD_HOST=zero` in `~/.profile`
+`export MPD_HOST=acccess` in `~/.profile`
