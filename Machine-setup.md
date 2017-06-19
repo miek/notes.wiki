@@ -10,3 +10,7 @@
 ## MPD host
 
 `export MPD_HOST=acccess` in `~/.profile`
+
+## Set default editor
+
+    sudo update-alternatives --config editor
